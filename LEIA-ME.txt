@@ -1,0 +1,17 @@
+STAR CLOUD GAMING v0.3
+
+PARA VISUALIZAR AGORA:
+- Extraia o ZIP.
+- Abra index.html no Chrome ou em um navegador moderno.
+- Esta versão tem CSS e JavaScript embutidos no próprio HTML, então o visual não depende de abrir arquivos CSS separados.
+
+PARA INSTALAR COMO PWA:
+- Hospede a pasta inteira em um endereço HTTPS.
+- Abra o endereço no Chrome do Android.
+- Menu ⋮ > Instalar app ou Adicionar à tela inicial.
+
+IMPORTANTE:
+- Abrir o HTML pelo leitor de HTML ou por file:// permite visualizar o protótipo, mas não instala como PWA e não ativa o service worker.
+- Esta ainda não é um APK.
+- O painel não executa jogos nem transmite vídeo. É necessário integrar um provedor de streaming real.
+- Não coloque senhas, tokens ou chaves privadas no aplicativo.

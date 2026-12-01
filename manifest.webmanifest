@@ -1,0 +1,17 @@
+{
+  "name": "Star Cloud Gaming",
+  "short_name": "Star Cloud",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b08",
+  "theme_color": "#07110b",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icons/star.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
